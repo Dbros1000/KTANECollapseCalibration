@@ -1,0 +1,10 @@
+{
+  "name": "collapseCalibration-Editor",
+  "references": [
+    "collapseCalibration"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": []
+}
